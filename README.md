@@ -1,4 +1,3 @@
 # My First Repository
 
-This project was updated on the main branch.
-
+This project was updated on both the main and feature branches.
